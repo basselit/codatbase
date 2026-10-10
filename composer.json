@@ -1,13 +1,13 @@
 {
     "name": "codatsoft/codatbase",
-    "version": "4.3.0",
-    "description": "Codatsoft Codebase Framework 4.3.0",
+    "version": "4.4.0",
+    "description": "Codatsoft Codebase Framework 4.4.0",
     "license": "MIT",
     "type": "library",
     "require": {
         "php": "^8.4",
         "laravel/framework": "13.30.0.0",
-        "guzzlehttp/guzzle": "8.0.1.0",
+        "guzzlehttp/guzzle": "7.15.5",
         "sentry/sentry-laravel": "^4.5.0"
     },
     "autoload": {
